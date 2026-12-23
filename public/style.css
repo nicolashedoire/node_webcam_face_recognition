@@ -54,3 +54,52 @@ button {
   font: inherit;
   cursor: pointer;
 }
+
+button:disabled {
+  cursor: default;
+}
+
+section {
+  margin-top: 2rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+#people {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#people li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+}
+
+#people span {
+  overflow-wrap: anywhere;
+}
+
+.note {
+  font-size: 0.9rem;
+}

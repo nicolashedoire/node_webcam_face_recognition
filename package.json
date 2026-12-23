@@ -1,7 +1,7 @@
 {
   "name": "node_webcam_face_recognition",
   "version": "2.0.0",
-  "description": "Détection de visages en direct depuis la webcam, avec Node.js, Socket.IO et OpenCV",
+  "description": "Reconnaissance de visages en direct depuis la webcam, avec Node.js, Socket.IO et OpenCV",
   "private": true,
   "type": "module",
   "main": "server.js",
@@ -11,7 +11,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "test": "node --test"
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
     "@techstark/opencv-js": "^5.0.0-release.1",

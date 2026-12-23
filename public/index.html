@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Détection de visages</title>
+  <title>Reconnaissance de visages</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
   <script src="/socket.io/socket.io.js" defer></script>
@@ -11,7 +11,7 @@
 </head>
 <body>
   <main>
-    <h1>Détection de visages</h1>
+    <h1>Reconnaissance de visages</h1>
     <div class="stage">
       <video id="video" autoplay playsinline muted></video>
       <canvas id="overlay"></canvas>
@@ -20,6 +20,19 @@
       <p id="status" role="status">Démarrage…</p>
       <button id="toggle" type="button">Démarrer</button>
     </div>
+
+    <section>
+      <h2>Personnes connues</h2>
+      <form id="enroll">
+        <label for="name">Prénom</label>
+        <input id="name" maxlength="40" autocomplete="off" required>
+        <button id="enroll-button" type="submit" disabled>Enregistrer ce visage</button>
+      </form>
+      <p id="enroll-message" role="status"></p>
+      <ul id="people"></ul>
+      <button id="clear" type="button" hidden>Tout effacer</button>
+      <p class="note">Demande l'accord de la personne avant de l'enregistrer. Le serveur garde son prénom et une empreinte de son visage (une suite de nombres), jamais la photo.</p>
+    </section>
   </main>
 </body>
 </html>
