@@ -1,16 +1,25 @@
 {
-  "name": "webcam_node",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "node_webcam_face_recognition",
+  "version": "2.0.0",
+  "description": "Détection de visages en direct depuis la webcam, avec Node.js, Socket.IO et OpenCV",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
   },
-  "author": "",
-  "license": "ISC",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
   "dependencies": {
-    "socket.io": "*",
-    "express": "*",
-    "opencv": "^6.0.0"
+    "@techstark/opencv-js": "^5.0.0-release.1",
+    "express": "^5.3.0",
+    "sharp": "^0.35.6",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
   }
 }
